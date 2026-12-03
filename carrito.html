@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nodo Store | Carrito</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="productos.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html"><img src="img/logo.svg" alt="Nodo Store"><span>Nodo Store</span></a>
+  <nav>
+    <div class="hamburguesa" id="hamburguesa"><span></span><span></span><span></span></div>
+    <ul id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="carrito">
+    <a href="carrito.html" title="Carrito">🛒</a>
+    <span class="carrito-contador">0</span>
+  </div>
+</header>
+
+<main>
+  <div class="carrito-container">
+    <h1>Carrito de compras</h1>
+
+    <div class="confirmacion" id="confirmacion"></div>
+
+    <div class="carrito-items" id="carrito-items"></div>
+
+    <div class="carrito-vacio" id="carrito-vacio" style="display:none">
+      <p>Tu carrito está vacío.</p>
+      <a class="btn" href="tienda.html">Ir a la tienda</a>
+    </div>
+
+    <div class="carrito-resumen" id="carrito-resumen">
+      <p>Total: <strong id="carrito-total">$0</strong></p>
+      <div class="carrito-acciones">
+        <button class="btn btn-borde" onclick="vaciarCarrito()">Vaciar</button>
+        <button class="btn" onclick="finalizarCompra()">Finalizar compra</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Nodo Store</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nodo Store | Contacto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="productos.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html"><img src="img/logo.svg" alt="Nodo Store"><span>Nodo Store</span></a>
+  <nav>
+    <div class="hamburguesa" id="hamburguesa"><span></span><span></span><span></span></div>
+    <ul id="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="contacto.html" class="actual">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="carrito">
+    <a href="carrito.html" title="Carrito">🛒</a>
+    <span class="carrito-contador">0</span>
+  </div>
+</header>
+
+<main class="contenedor contacto">
+  <h2 class="titulo-seccion" style="margin-bottom:0">Contacto</h2>
+  <p style="color:var(--suave)">¿Dudas sobre un producto o un pedido? Escribinos.</p>
+
+  <form class="form-contacto">
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Mensaje" rows="5" required></textarea>
+    <button class="btn" type="submit">Enviar mensaje</button>
+  </form>
+</main>
+
+<footer>
+  <div class="redes">
+    <a href="#" class="red" aria-label="Instagram"><img src="img/instagram.png" alt="Instagram"></a>
+    <a href="#" class="red" aria-label="TikTok"><img src="img/tiktok.png" alt="TikTok"></a>
+    <a href="#" class="red" aria-label="YouTube"><img src="img/youtube.png" alt="YouTube"></a>
+  </div>
+  <p>© 2026 Nodo Store</p>
+</footer>
+
+</body>
+</html>

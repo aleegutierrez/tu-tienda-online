@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nodo Store | Inicio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nodo Store: tecnología y accesorios con envío a todo el país.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="productos.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html"><img src="img/logo.svg" alt="Nodo Store"><span>Nodo Store</span></a>
+  <nav>
+    <div class="hamburguesa" id="hamburguesa"><span></span><span></span><span></span></div>
+    <ul id="menu">
+      <li><a href="index.html" class="actual">Inicio</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="carrito">
+    <a href="carrito.html" title="Carrito">🛒</a>
+    <span class="carrito-contador">0</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>Tecnología que se nota</h1>
+      <p>Auriculares, periféricos y accesorios seleccionados para tu escritorio, tu estudio y tu día a día.</p>
+      <div class="botones">
+        <a class="btn" href="tienda.html">Ver la tienda</a>
+        <a class="btn btn-borde" href="contacto.html">Contactanos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contenedor">
+    <h2 class="titulo-seccion">Destacados</h2>
+    <div class="productos-grid" id="destacados"></div>
+    <p style="text-align:center;margin-top:30px"><a class="btn btn-borde" href="tienda.html">Ver todos los productos</a></p>
+  </section>
+
+  <section class="contenedor" style="padding-top:0">
+    <div class="beneficios">
+      <div class="beneficio"><div class="icono">🚚</div><h3>Envío a todo el país</h3><p>Despachamos en 24/48 hs hábiles.</p></div>
+      <div class="beneficio"><div class="icono">🔒</div><h3>Compra segura</h3><p>Tus datos siempre protegidos.</p></div>
+      <div class="beneficio"><div class="icono">↩️</div><h3>Cambios sin vueltas</h3><p>30 días para cambiar tu producto.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="redes">
+    <a href="#" class="red" aria-label="Instagram"><img src="img/instagram.png" alt="Instagram"></a>
+    <a href="#" class="red" aria-label="TikTok"><img src="img/tiktok.png" alt="TikTok"></a>
+    <a href="#" class="red" aria-label="YouTube"><img src="img/youtube.png" alt="YouTube"></a>
+  </div>
+  <p>© 2026 Nodo Store</p>
+</footer>
+
+</body>
+</html>
