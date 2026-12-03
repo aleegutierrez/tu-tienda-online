@@ -1,1 +1,1 @@
-este proyecto es una tienda online que te permite comprar variedad de articulos, agregar al carrito y eliminar cuando quieras tus selecciones, eligiendo una en especial sin tener que volver a elegir la que ya tenias elegida. 
+Este proyecto es una tienda online que te permite comprar variedad de articulos, agregar al carrito y eliminar cuando quieras tus selecciones, eligiendo una en especial sin tener que volver a elegir la que ya tenias elegida. 
